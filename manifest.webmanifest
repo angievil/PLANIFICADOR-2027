@@ -1,0 +1,40 @@
+{
+  "id": "./",
+  "name": "Mi 2027, organizador personal",
+  "short_name": "Mi 2027",
+  "description": "Dinero, tareas, proyectos y metas del 2027, guardados en tu equipo.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#141215",
+  "icons": [
+    {
+      "src": "iconos/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "iconos/512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "iconos/512-m.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dinero",
+      "url": "./#dinero"
+    },
+    {
+      "name": "Tareas",
+      "url": "./#tareas"
+    }
+  ]
+}
